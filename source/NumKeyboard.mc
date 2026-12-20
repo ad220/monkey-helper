@@ -40,6 +40,11 @@ class NumKeyboard extends WatchUi.View {
         setKeyToSelectableInteraction(true);
     }
 
+    (:am)
+    public function onShow() as Void {
+        setActionMenuIndicator({:enabled => true});
+    }
+
     public function onUpdate(dc as Dc) as Void {
         UI.enableAA(dc);
         dc.setColor(THEME_COLOR_TXT, THEME_COLOR_BG);
@@ -81,7 +86,14 @@ class NumKeyboardDlgt extends WatchUi.BehaviorDelegate {
         return true;
     }
 
+    (:not_am)
     public function onMenu() as Boolean {
+        callback.invoke(num);
+        return true;
+    }
+
+    (:am)
+    public function onActionMenu() as Boolean {
         callback.invoke(num);
         return true;
     }
