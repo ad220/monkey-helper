@@ -40,14 +40,14 @@ class LoadingView extends WatchUi.View {
 
         // the loading view icon should be 15% of screen size
         if (icon != null) {
-            mLayout.add(new Bitmap({
+            (mLayout as Array).add(new Bitmap({
                 :rezId  => icon,
                 :locX   => 0.425 * Screen.WIDTH,
                 :locY   => 0.29 * Screen.HEIGHT,
             }));
         }
         if (title != null) {
-            mLayout.add(new Text({
+            (mLayout as Array).add(new Text({
                 :text   => title,
                 :color  => THEME_COLOR_TXT,
                 :locX   => 0.50 * Screen.WIDTH,
