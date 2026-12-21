@@ -59,12 +59,18 @@ class NumKeyboardDlgt extends WatchUi.BehaviorDelegate {
 
     public function initialize(
         view as NumKeyboard,
-        callback as Method(n as String) as Void
+        callback as Method(n as String) as Void,
+        initValue as String?
     ) {
         BehaviorDelegate.initialize();
 
         self.view       = view;
         self.callback   = callback;
+
+        if (initValue != null) {
+            num = initValue;
+            (view.findDrawableById(:numLabel) as Text).setText(num);
+        }
     }
 
     public function onSelectable(selectableEvent as SelectableEvent) as Boolean {
