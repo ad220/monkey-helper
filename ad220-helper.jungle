@@ -111,7 +111,7 @@ vivoactive6.excludeAnnotations              = not_sys6; buttons; no_am; $(vivoac
 
 
 # Old devices with 5 buttons layout
-d2charlie.excludeAnnotations                = sys6; touchscreen; am; $(d2charlie)
+d2charlie.excludeAnnotations                = sys6; touchscreen; am; $(d2charlie.excludeAnnotations)
 d2delta.excludeAnnotations                  = sys6; touchscreen; am; $(d2delta.excludeAnnotations)
 d2deltapx.excludeAnnotations                = sys6; touchscreen; am; $(d2deltapx.excludeAnnotations)
 d2deltas.excludeAnnotations                 = sys6; touchscreen; am; $(d2deltas.excludeAnnotations)
