@@ -1,5 +1,6 @@
 base.sourcePath                 = $(base.sourcePath); source
 
+round-208x208.sourcePath        = $(round-208x208.sourcePath); include/screen/round-208x208.mc
 round-218x218.sourcePath        = $(round-218x218.sourcePath); include/screen/round-218x218.mc
 round-240x240.sourcePath        = $(round-240x240.sourcePath); include/screen/round-240x240.mc
 round-260x260.sourcePath        = $(round-260x260.sourcePath); include/screen/round-260x260.mc
@@ -65,7 +66,7 @@ fr255s.excludeAnnotations                   = not_sys6; touchscreen; am; $(fr255
 fr255sm.excludeAnnotations                  = not_sys6; touchscreen; am; $(fr255sm.excludeAnnotations)
 fr265.excludeAnnotations                    = not_sys6; touchscreen; am; $(fr265.excludeAnnotations)
 fr265s.excludeAnnotations                   = not_sys6; touchscreen; am; $(fr265s.excludeAnnotations)
-# fr55.excludeAnnotations                     = not_sys6; touchscreen; am; $(fr55.excludeAnnotations)
+fr55.excludeAnnotations                     = not_sys6; touchscreen; am; $(fr55.excludeAnnotations)
 fr57042mm.excludeAnnotations                = not_sys6; touchscreen; am; $(fr57042mm.excludeAnnotations)
 fr57047mm.excludeAnnotations                = not_sys6; touchscreen; am; $(fr57047mm.excludeAnnotations)
 fr945lte.excludeAnnotations                 = not_sys6; touchscreen; am; $(fr945lte.excludeAnnotations)
