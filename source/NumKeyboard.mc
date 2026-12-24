@@ -9,15 +9,10 @@ module Helper {
 module UI {
 
 class NumKeyboard extends WatchUi.View {
-    private var title as String or ResourceId;
 
     public function initialize(title as String or ResourceId) {
         View.initialize();
-
-        self.title = title;
-    }
-
-    public function onLayout(dc as Dc) as Void {
+        
         mLayout = [
             new Text({
                 :text           => title,
@@ -37,6 +32,9 @@ class NumKeyboard extends WatchUi.View {
             new NumKey(-1),
         ];
         for (var i=9; i>0; i--) { mLayout.add(new NumKey(i)); }
+    }
+
+    public function onLayout(dc as Dc) as Void {
         setKeyToSelectableInteraction(true);
     }
 
