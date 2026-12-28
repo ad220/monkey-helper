@@ -3,8 +3,11 @@
 Generic code I use in most of my ConnectIQ projects, featuring:
 - sort function compatible with older devices
 - timer controller class to workaround the 3 timer per app limit
-- UI helpers and screen size 
-- `buttons` and `touchscreen` annotations depending on the main user input for the device
+- UI helpers
+    * a loading screen, a notif view and a numeric keyboard
+    * custom global theme
+    * screen size macros
+- `buttons`/`touchscreen` and `am`/`not_am` annotations depending on the main user input for the device
 
 I'm not using a Monkey Barrel to wrap this because they don't work with exclude annotations and that sucks.
 
@@ -21,6 +24,9 @@ I'm not using a Monkey Barrel to wrap this because they don't work with exclude 
 3. In your project `monkey.jungle` file, set up the helper module. You can select which module from the helper you want to use or not in your project with excludeAnnotations. 
     - exclude `:sort` to remove the compatSort function
     - exclude `:ui` to remove the UI helpers
+        * exclude `loading` to remove the loading screen (requires the timer controller)
+        * exclude `notif` to remove the notification view
+        * exclude `num_keyboard` to remove the numeric keyboard
     - exclude `:screen` to remove the screen size macros
     - exclude `:timer` to remove the timer controller, **IF YOU DON'T :**
         * exclude `:timer_df` in a standard app with Toybox.Timer support
